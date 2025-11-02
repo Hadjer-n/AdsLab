@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/AdsLab/static/css/main.d4b056c0.css",
+    "main.js": "/AdsLab/static/js/main.5ddf3c2a.js",
+    "static/media/LLM&chips.png": "/AdsLab/static/media/LLM&chips.1bcf52b8e15523505e88.png",
+    "static/media/SC.jpg": "/AdsLab/static/media/SC.8c9bf5eebe85fb8adb4d.jpg",
+    "static/media/ADS-removebg-preview.png": "/AdsLab/static/media/ADS-removebg-preview.f901ae571b2885da33b3.png",
+    "static/media/SDU-removebg-preview.png": "/AdsLab/static/media/SDU-removebg-preview.c839115916c68b9aff38.png",
+    "static/media/Muhammad.jpg": "/AdsLab/static/media/Muhammad.eb11ce6ae73223499214.jpg",
+    "index.html": "/AdsLab/index.html",
+    "main.d4b056c0.css.map": "/AdsLab/static/css/main.d4b056c0.css.map",
+    "main.5ddf3c2a.js.map": "/AdsLab/static/js/main.5ddf3c2a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d4b056c0.css",
+    "static/js/main.5ddf3c2a.js"
+  ]
+}
